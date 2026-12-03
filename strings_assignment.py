@@ -175,11 +175,18 @@ print(" ".join(words))
 
 #Task 20 Bonus challenge: Clean an email address
 email = " Hamza.Ali@Gmail.com "
+
 cleand=email.strip().lower()
 print(cleand)
+
 print('@' in cleand)
+
 print(cleand.endswith('.com') )
+
 print(cleand.find('@'))
+
 print(cleand.replace('@','at'))
+
 username=cleand[0:9]
+
 print(username)
