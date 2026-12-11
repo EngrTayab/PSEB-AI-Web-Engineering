@@ -6,8 +6,7 @@ fare_base=100
 fare=fare_base +(40*km)
 
 if hour>=22 or hour<7:
-    percentage = fare_base * 0.20
-    fare += percentage + fare_base
+    fare += fare *0.20
 print(f'{km} km at hour {hour} Total fare {fare}')
 
 
